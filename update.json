@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/kaixindeqiezi/qiche-reminder-updates/releases/download/v1.0.0/qiche-reminder-harmony4.apk",
-  "notes": "首个支持在线更新的版本。"
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/kaixindeqiezi/qiche-reminder-updates/releases/download/v1.1.0/qiche-reminder-harmony4.apk",
+  "notes": "检测框移到画面顶部；新增画中画悬浮监测，可同时使用接单软件。"
 }
